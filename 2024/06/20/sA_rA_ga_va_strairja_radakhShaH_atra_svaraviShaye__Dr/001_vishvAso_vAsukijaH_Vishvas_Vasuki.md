@@ -1,0 +1,33 @@
++++
+title = "001 विश्वासो वासुकिजः (Vishvas Vasuki)"
++++
+[[विश्वासो वासुकिजः (Vishvas Vasuki)	2024-06-26, 05:25:17 [Source](https://groups.google.com/g/shabda-shAstram/c/DrRUnbGlyqE)]]
+
+एतयोर् इदं सन्नतराभाववचनं स्यात् -
+
+  
+
+सव्ँवथ्सर॑स्य स॒वितुः ।   
+प्रै॒ष॒कृत्प्र॑थ॒मस्स्मृ॑तः ।  
+
+
+
+
+
+> --  
+> You received this message because you are subscribed to the Google
+> Groups "shabda-shAstram शब्द-शास्त्रम्" group.  
+> To unsubscribe from this group and stop receiving emails from it, send
+> an email to [shabda-shastr...@googlegroups.com]().  
+> To view this discussion on the web visit
+> [https://groups.google.com/d/msgid/shabda-shastram/CACPSbkmgo1nnaJA-Btfv%3Df3zTcvEh1V4AG4ZVf-b9aKP-cw-qQ%40mail.gmail.com](https://groups.google.com/d/msgid/shabda-shastram/CACPSbkmgo1nnaJA-Btfv%3Df3zTcvEh1V4AG4ZVf-b9aKP-cw-qQ%40mail.gmail.com?utm_medium=email&utm_source=footer).  
+
+  
+
+  
+
+--   
+
+--  
+Vishvas /विश्वासः  
+  

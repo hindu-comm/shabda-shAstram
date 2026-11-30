@@ -1,0 +1,39 @@
++++
+title = "026 S. L. Abhyankar"
++++
+[[S. L. Abhyankar	2022-12-20, 10:05:17 [Source](https://groups.google.com/g/shabda-shAstram/c/9dsFGUi12cY)]]
+
+**मूलतः कात्यायनैः वार्त्तिकानीति अधिकानि सूत्राणि प्रस्तुतानि न तु सूत्रे सूत्रे भाष्यम् \| एवं सति किं नु तेषां नामोल्लेखः ?**
+
+  
+
+Cordially, S. L. Abhyankar  
+सस्नेहमिदम्अभ्यंकरकुलोत्पन्नस्यश्रीपादस्य\|  
+"श्रीपतेः पदयुगं स्मरणीयम् ।"  
+My blogs मम जालपुटानि -
+
+१[संस्कृताध्ययनम्](http://slabhyankar.wordpress.com/) २[सरलं संस्कृतम्](http://simplesanskrit.wordpress.com/)३[संस्कृतभवनम्](http://sanskritabhavanam.wordpress.com/)४[गीतान्वेषणम्](http://study1geetaa2sanskrit.wordpress.com/)५[गीतायाः धात्वभ्यासः](http://dhaatusingeetaa.wordpress.com/)
+
+६[संस्कृत-व्याकरणस्य अध्ययनम्](http://grammarofsanskrit.wordpress.com/)७[संस्कृतप्रसृतिः](http://sanskritaprasruti.wordpress.com/)८[उपनिषदध्ययनम्](http://upanishat.wordpress.com/)९[संस्कृतचर्चा](http://samskrutacharchaa.wordpress.com/)१०[ज्योतिर्विज्ञानम्](https://jyotirvigyaanam.wordpress.com/)
+
+११[गणिताभ्यासः](https://ganitabhyas.wordpress.com/)
+
+My YouTube videos on Sanskrit are at this channel \<[https://www.youtube.com/channel/UCHnw6UVN1Q6wLgEsbuyuMVA](https://www.youtube.com/channel/UCHnw6UVN1Q6wLgEsbuyuMVA)\>
+
+[](http://samskrutacharchaa.wordpress.com/)
+
+  
+  
+  
+  
+  
+  
+
+  
+
+
+
+
+
+> To view this discussion on the web visit
+> [https://groups.google.com/d/msgid/hindu-vidya/CAFY6qgE-%3DDUyDn_oQa_RDxp-c3WbmFrNFkrrMpTN1cjh6s%3DSpQ%40mail.gmail.com](https://groups.google.com/d/msgid/hindu-vidya/CAFY6qgE-%3DDUyDn_oQa_RDxp-c3WbmFrNFkrrMpTN1cjh6s%3DSpQ%40mail.gmail.com?utm_medium=email&utm_source=footer).  
